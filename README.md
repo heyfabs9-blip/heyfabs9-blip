@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # ¡Hola! Soy Fabián Velázquez Cardoso 👋
 ### Data Scientist Jr. | Data Science Orientado a Negocio
 
